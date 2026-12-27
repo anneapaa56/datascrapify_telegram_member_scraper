@@ -12,7 +12,7 @@
 
 ## Overview
 
-This project provides a simple Python interface for the DataScrapify [Telegram Group and Channel Member Scraper](https://www.datascrapify.com/product/Telegram-Group-and-Channel-Member-Scraper).
+This project provides a simple Python interface for the DataScrapify [Telegram Group and Channel Member Scraper](https://www.datascrapify.com/product/Telegram-Group-and-Channel-Member-Scraper?ref=git_anne).
 
 Pass a registered Telegram account number, group ID, campaign name, and scraper options as parameters. The script starts a DataScrapify campaign, waits for the process to finish, retrieves the result using its `processId`, and saves the returned records to a local JSON file.
 
@@ -35,7 +35,7 @@ Pass a registered Telegram account number, group ID, campaign name, and scraper 
 - A DataScrapify account
 - A DataScrapify API key
 - A Telegram account registered with DataScrapify
-- Access to the [Telegram Group and Channel Member Scraper](https://www.datascrapify.com/product/Telegram-Group-and-Channel-Member-Scraper)
+- Access to the [Telegram Group and Channel Member Scraper](https://www.datascrapify.com/product/Telegram-Group-and-Channel-Member-Scraper?ref=git_anne)
 
 ## Installation
 
@@ -329,7 +329,7 @@ Use this scraper only for groups you are authorized to access and for lawful pur
 
 This Python project uses:
 
-[Telegram Group and Channel Member Scraper](https://www.datascrapify.com/product/Telegram-Group-and-Channel-Member-Scraper)
+[Telegram Group and Channel Member Scraper](https://www.datascrapify.com/product/Telegram-Group-and-Channel-Member-Scraper?ref=git_anne)
 
 For product access, API availability, and account requirements, refer to the DataScrapify product and account pages.
 
