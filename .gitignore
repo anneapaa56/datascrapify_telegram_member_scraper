@@ -1,0 +1,8 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+telegram_groups.json
+telegram_group_members.json
+telegram_campaign_result.json
